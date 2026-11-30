@@ -1,0 +1,6 @@
+{
+  "name": "InfraCare — Hệ thống quản trị hạ tầng đô thị",
+  "description": "Hệ thống quản lý toàn bộ vòng đời xử lý sự cố hạ tầng đô thị: phản ánh người dân, tiếp nhận, xác minh sự cố, điều phối công việc, thi công nhật ký và nghiệm thu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
